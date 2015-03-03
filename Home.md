@@ -1,6 +1,6 @@
 Welcome to the phonebook wiki!
 
-The main goal of the Phonebook application is to support the phone book for several people. The phone book of each person should hold all contacts of that person. A person has a name and a contact is composed of a phone number and a name. The name of a person should unique in the application. You cannot have two contacts in the same phone book with the same name.
+The main goal of the Phonebook application is to support a personal phone book that contains all contacts of its owner. The personal phonebook is identified by the owner's name, which is, therefore, unique. The phonebook contains a set of contact, where each contact is composed of a phone number and a name. It is not possible to have two contacts for the same person in the same personal phone book.
 
 Functionalities:
 
