@@ -29,3 +29,40 @@ Test Case Suite List:
  * Remove a non-existing contact from a valid person - INSUC
 
 Note: Valid person stands for an existing person. Invalid person stands for a non-existing person. This case is represented by a name that does not have any person associated to.
+
+Sprint Burndown (For each task identify initial estimation in hours, amount of hours of work to be done and member(s) participating in task):
+* Develop Application Domain (DML)
+ * Estimation - 1 hour
+ * Assigned - 
+ * Work to be done - 
+* Implement Add Person Test Suite 
+ * Estimation - 2 hours
+ * Assigned - 
+ * Work to be done - 
+* Fill domain and service for Add Person Functionality
+ * Estimation - 1 hour
+ * Assigned - 
+ * Work to be done - 
+* Implement Add Contact Test Suite * Estimation - 2 hours
+ * Assigned - 
+ * Work to be done - 
+* Fill domain and service for Add Contact Functionality
+ * Estimation - 1 hour
+ * Assigned - 
+ * Work to be done - 
+* Implement Remove Person Test Suite
+ * Estimation - 1 hour
+ * Assigned - 
+ * Work to be done - 
+* Fill domain and service for Person Contact Functionality
+ * Estimation - 1 hour
+ * Assigned - 
+ * Work to be done - 
+* Implement Remove Contact Test Suite
+ * Estimation - 1 hour
+ * Assigned - 
+ * Work to be done - 
+* Fill domain and service for Remove Contact Functionality
+ * Estimation - 1 hour
+ * Assigned - 
+ * Work to be done - 
