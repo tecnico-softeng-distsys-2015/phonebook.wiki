@@ -8,4 +8,10 @@ Functionalities:
 * Add and remove a contact from a phone book
 * List all contacts, of a given person, whose name starts with a given string
 * Compute statistics about the application: number of registered people, total number of contacts and person with more contacts.
+* Import/export contacts of a person
+
+Project Execution
+
+1. [Product Backlog](https://github.com/tecnico-softeng-distsys-2015/phonebook/wiki/Product-Backlog)
+2. 
 
