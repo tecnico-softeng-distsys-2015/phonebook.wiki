@@ -8,10 +8,10 @@ List of Stories for this Sprint:
 Test Case List:
 
 * Add Person:
- * Add a new Person, which name does not already exist - PASS
- * Add a new Person, which name already exists - FAIL
+ * Add a new Person, which name does not already exist - SUC
+ * Add a new Person, which name already exists - INSUC
 * Add Contact:
- * Add a new contact, with non-existing name and correct number - PASS
+ * Add a new contact, with non-existing name and correct number - SUC
  * Add a new contact, with non-existing person
  * Add a new contact, with an existing name for a valid person
 * Remove Person
