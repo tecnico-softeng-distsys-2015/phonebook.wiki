@@ -1,24 +1,31 @@
-List of Stories for this Sprint:
+List of Stories/Tasks for this Sprint:
 
 * Add Person: 
+ * Tasks: Develop Application Domain (DML), Implement Add Person Test Suite, Fill domain and service for Add Person Functionality
 * Add Contact:
+ * Tasks: Implement Add Contact Test Suite, Fill domain and service for Add Contact Functionality
 * Remove Person:
+ * Tasks: Implement Remove Person Test Suite, Fill domain and service for Person Contact Functionality
 * Remove Contact: 
+ * Tasks: Implement Remove Contact Test Suite, Fill domain and service for Remove Contact Functionality
 
-Test Case List:
+Test Case Suite List:
 
-* Add Person:
+* Add Person Test Suite :
  * Add a new Person, which name does not already exist - SUC
  * Add a new Person, which name already exists - INSUC
-* Add Contact:
- * Add a new contact, with non-existing name and correct number - SUC
- * Add a new contact, with non-existing person
- * Add a new contact, with an existing name for a valid person
-* Remove Person
- * Remove a valid person without contacts
- * Remove a valid person with contacts
- * Remove and invalid person
-* Remove Contact
- * Remove a valid contact from a valid person
- * Remove a contact from an invalid person
- * Remove an invalid contact from a valid person
+* Add Contact Test Suite:
+ * Add a new contact, with non-existing name and correct number, for a valid person - SUC
+ * Add a new contact, with a valid name and phone number, for a non-existing person - INSUC
+ * Add a new contact, with a repeated name and valid phone number, for a valid person - INSUC
+ * Add a new contact, with a valid name and invalid phone number, for a valid person - INSUC
+* Remove Person Test Suite:
+ * Remove a valid person without contacts - SUC
+ * Remove a valid person with contacts - SUC
+ * Remove an invalid person - INSUC
+* Remove Contact Test Suite:
+ * Remove a valid contact from a valid person - INSUC
+ * Remove a contact from an invalid person - INSUC
+ * Remove a non-existing contact from a valid person - INSUC
+
+Note: Valid person stands for an existing person. Invalid person stands for a non-existing person. This case is represented by a name that does not have any person associated to.
