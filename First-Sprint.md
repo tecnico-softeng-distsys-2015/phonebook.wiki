@@ -11,7 +11,6 @@ Test Case List:
  * Add a new Person, which name does not already exist - PASS
  * Add a new Person, which name already exists - FAIL
 * Add Contact:
-
  * Add a new contact, with non-existing name and correct number - PASS
  * Add a new contact, with non-existing person
  * Add a new contact, with an existing name for a valid person
