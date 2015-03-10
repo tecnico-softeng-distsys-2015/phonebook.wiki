@@ -1,12 +1,12 @@
 List of Stories/Tasks for this Sprint:
 
-* Add Person: Add a person to the PhoneBook application. Receives as input the name of the person to add.
+* Add Person: issue [#1](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/1) Add a person to the PhoneBook application. Receives as input the name of the person to add.
  * Tasks: Develop Application Domain (DML), Implement Add Person Test Suite, Fill domain and service for Add Person Functionality.
-* Add Contact: Add a contact to the phone book of a person. Receives as input the name of the person and the name and phone number of the contact to add.
+* Add Contact: issue [#3](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/3) Add a contact to the phone book of a person. Receives as input the name of the person and the name and phone number of the contact to add.
  * Tasks: Implement Add Contact Test Suite, Fill domain and service for Add Contact Functionality
-* Remove Person: Remove the phone book of the given person. All information concerning the person is removed from the application. Receives 
+* Remove Person: issue [#3](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/3) Remove the phone book of the given person. All information concerning the person is removed from the application. Receives 
  * Tasks: Implement Remove Person Test Suite, Fill domain and service for Person Contact Functionality
-* Remove Contact: 
+* Remove Contact: issue [#4](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/4)
  * Tasks: Implement Remove Contact Test Suite, Fill domain and service for Remove Contact Functionality
 
 Test Case Suite List:
