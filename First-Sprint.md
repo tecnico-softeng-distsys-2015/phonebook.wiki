@@ -12,8 +12,11 @@ List of Stories/Tasks for this Sprint:
 Test Case Suite List:
 
 * Add Person Test Suite :
- * Add a new Person, which name does not already exist - SUC
- * Add a new Person, which name already exists - INSUC
+| Person name | Result |
+| ----------- | ------ |
+| new name    | SUC person is created with the given name |
+| name exists | FAIL no changes |
+
 * Add Contact Test Suite:
  * Add a new contact, with non-existing name and correct number, for a valid person - SUC
  * Add a new contact, with a valid name and phone number, for a non-existing person - INSUC
