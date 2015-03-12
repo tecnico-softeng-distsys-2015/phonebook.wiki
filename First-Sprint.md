@@ -11,7 +11,8 @@ List of Stories/Tasks for this Sprint:
 
 Test Case Suite List:
 
-* Add Person Test Suite :
+* Add Person Test Suite : 
+
 | Person name | Result |
 | ----------- | ------ |
 | new name    | SUC person is created with the given name |
