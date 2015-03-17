@@ -1,6 +1,6 @@
 List of Stories/Tasks for this Sprint:
 
-* Add Person: issue [#1](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/1) Add a person to the PhoneBook application. Receives as input the name of the person to add.
+* Add Person: issue [#1] Add a person to the PhoneBook application. Receives as input the name of the person to add.
  * Tasks: Develop Application Domain (DML), Implement Add Person Test Suite, Fill domain and service for Add Person Functionality.
 * Add Contact: issue [#3](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/3) Add a contact to the phone book of a person. Receives as input the name of the person and the name and phone number of the contact to add.
  * Tasks: Implement Add Contact Test Suite, Fill domain and service for Add Contact Functionality
