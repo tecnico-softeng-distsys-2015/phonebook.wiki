@@ -1,6 +1,6 @@
 Sprint Backlog
 
-* Add Login #9[#9](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/9)
+* Add Login [#9](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/9)
 * Export Contact [#5](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/5)
 * Import Contacts [#6](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/6)
 * List All People [#7](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/7)
