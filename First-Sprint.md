@@ -14,7 +14,7 @@ Test Case Suite List:
 * Add Person Test Suite : 
 
 | Test Case | Person name | Result |
-| --------- | ----------- | ------- |
+| --------- | ----------- | ------ |
 | 1         | new name    | SUC - person is created with the given name |
 | 2         | name exists | FAIL - no changes |
 
