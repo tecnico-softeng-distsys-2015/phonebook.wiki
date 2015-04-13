@@ -1,6 +1,6 @@
 Project planing and execution of first week:
 
-| Group Member | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday | Planned tasks| Implemented tasks|
+| Group Member | M | T | W | T | F | S | S | Planned tasks| Implemented tasks|
 | ------ | ------ | ------- | --------- | -------- | ------ | -------- | ------ | ------- | ----------- |
 | Member |        |         |           |          |        |          |        | Tasks   | Tasks       |
 | ------ | ------ | ------- | --------- | -------- | ------ | -------- | ------ | ------- | ----------- |
