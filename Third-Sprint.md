@@ -7,7 +7,8 @@ Sprint Backlog:
 * Import Contacts [#6](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/6)
 * List All People [#7](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/7)
 * Get Contacts of a Person [#3](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/3)
-* Compute Statistics [#](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/9)
+* Compute Statistics [#17](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/17)
 
 Project Planing and Execution:
 * [First Week](https://github.com/tecnico-softeng-distsys-2015/phonebook/wiki/First-Week)
+* [Second Week](https://github.com/tecnico-softeng-distsys-2015/phonebook/wiki/Second-Week)
