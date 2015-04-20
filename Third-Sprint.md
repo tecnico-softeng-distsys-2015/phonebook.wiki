@@ -10,5 +10,5 @@ Sprint Backlog:
 * Compute Statistics [#17](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/17)
 
 Project Planing and Execution:
-* [First Week](https://github.com/tecnico-softeng-distsys-2015/phonebook/wiki/First-Week)
-* [Second Week](https://github.com/tecnico-softeng-distsys-2015/phonebook/wiki/Second-Week)
+* [First Week](https://github.com/tecnico-softeng-distsys-2015/A_16_15_35-project/wiki/First-Week)
+* [Second Week](https://github.com/tecnico-softeng-distsys-2015/A_16_15_35-project/wiki/Second-Week)
