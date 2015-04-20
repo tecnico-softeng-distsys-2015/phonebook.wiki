@@ -1,7 +1,7 @@
 This page describes the stories to develop in the third sprint.
 
 Sprint Backlog:
-MUDAR PARA AS NOSSAS HISTORIAS!!!!
+
 * Add Login [#9](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/9)
 * Export Contact [#5](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/5)
 * Import Contacts [#6](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/6)
@@ -10,5 +10,5 @@ MUDAR PARA AS NOSSAS HISTORIAS!!!!
 * Compute Statistics [#17](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/17)
 
 Project Planing and Execution:
-* [First Week](https://github.com/tecnico-softeng-distsys-2015/A_16_15_35-project/wiki/First-Week)
-* [Second Week](https://github.com/tecnico-softeng-distsys-2015/A_16_15_35-project/wiki/Second-Week)
+* [First Week](https://github.com/tecnico-softeng-distsys-2015/phonebook/wiki/First-Week)
+* [Second Week](https://github.com/tecnico-softeng-distsys-2015/phonebook/wiki/Second-Week)
