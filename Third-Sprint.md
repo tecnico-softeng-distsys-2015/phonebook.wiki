@@ -1,7 +1,7 @@
 This page describes the stories to develop in the third sprint.
 
 Sprint Backlog:
-
+MUDAR PARA AS NOSSAS HISTORIAS!!!!
 * Add Login [#9](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/9)
 * Export Contact [#5](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/5)
 * Import Contacts [#6](https://github.com/tecnico-softeng-distsys-2015/phonebook/issues/6)
